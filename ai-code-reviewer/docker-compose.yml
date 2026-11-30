@@ -19,7 +19,6 @@ services:
       - "8000:8000"
     environment:
       # Pass secrets from your local .env file into the container.
-      # Never bake secrets into the image -- they'd be visible in
       # docker history and in any image registry you push to.
       - GITHUB_TOKEN=${GITHUB_TOKEN}
       - GITHUB_REPO=${GITHUB_REPO}
